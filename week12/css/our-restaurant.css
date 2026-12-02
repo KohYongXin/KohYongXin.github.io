@@ -49,7 +49,6 @@ body {
     font-family: 'Lora', serif;
     font-size: 20px;
     font-weight: normal;
-    width: 556px;
 }
 
 .elegance {
@@ -62,6 +61,7 @@ body {
     font-size: 60px;
     font-weight: normal;
     margin: 0;
+    padding: 40px;
 }
 
 .elegance-imgs {
@@ -186,10 +186,6 @@ body {
         background-size: cover;
         background-position: center;
         min-height: 500px;
-    }
-
-    .restaurant-text h1 {
-        width: 491px;
     }
 
     .restaurant-img {

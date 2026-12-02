@@ -63,7 +63,6 @@ h4 {
 .popular-header p {
     max-width: 600px;
     margin: 0 auto;
-    padding: 20px;
 }
 
 .menu-grid {
@@ -129,7 +128,7 @@ h3 {
 
 .atmosphere-section {
     min-height: 600px;
-    background-image: url(../images/at-bg.jpg);
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(../images/at-bg.jpg);
     background-size: cover;
     background-position: center;
     color: white;

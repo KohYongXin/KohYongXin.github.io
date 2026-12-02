@@ -106,6 +106,17 @@ body {
     flex-direction: column;
     align-items: center;
     justify-content: center;
+    flex: 1;
+}
+
+.commitment-img1 {
+    flex: 1;
+    object-fit: cover;
+}
+
+.commitment-img2 {
+    flex: 0.8;
+    object-fit: cover;
 }
 
 .our-commitment-text h1 {
@@ -118,7 +129,6 @@ body {
     font-family: "Lora", sans-serif;
     font-size: 16px;
     width: 60%;
-    text-align: justify;
 }
 
 .achievements {
