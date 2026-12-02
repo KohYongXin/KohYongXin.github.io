@@ -1,0 +1,227 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Lora:ital,wght@0,400..700;1,400..700&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+}
+
+.header-section {
+    background-color: white;
+    color: black;
+}
+
+.our-restaurant-section {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    background-color: black;
+    color: white;
+}
+
+.restaurant-img {
+    background-image: url(../images/restaurant-bg.png);
+    background-size: cover;
+    background-position: center;
+    min-height: 700px;
+    flex: 1;
+}
+
+.restaurant-text {
+    flex: 1;
+    padding: 40px;
+}
+
+.restaurant-text h1 {
+    font-family: 'Bebas Neue', cursive;
+    font-size: 70px;
+    font-weight: normal;
+}
+
+.restaurant-text p {
+    font-family: 'Work Sans', sans-serif;
+    font-size: 10px;
+}
+
+.restaurant-text h2 {
+    font-family: 'Lora', serif;
+    font-size: 20px;
+    font-weight: normal;
+    width: 556px;
+}
+
+.elegance {
+    padding: 60px 0;
+}
+
+.elegance h1 {
+    text-align: center;
+    font-family: 'Bebas Neue', cursive;
+    font-size: 60px;
+    font-weight: normal;
+    margin: 0;
+}
+
+.elegance-imgs {
+    display: flex;
+    align-items: center;
+    gap: 70px;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 60px;
+}
+
+.elegance-img1 {
+    background-image: url(../images/elegance1.png);
+    background-position: center;
+    background-size: cover;
+    height: 300px;
+    flex: 1;
+}
+
+.elegance-img2 {
+    background-image: url(../images/elegance2.png);
+    background-position: center;
+    background-size: cover;
+    height: 550px;
+    flex: 2;
+}
+
+.elegance-img3 {
+    background-image: url(../images/elegance3.png);
+    background-position: center;
+    background-size: cover;
+    height: 300px;
+    flex: 1;
+}
+
+.gallery-text {
+    text-align: center;
+    padding: 20px;
+}
+
+.gallery-text h1 {
+    font-family: 'Bebas Neue', cursive;
+    font-size: 60px;
+    font-weight: normal;
+    margin: 0;
+}
+
+.gallery-text p {
+    font-family: 'Lora', serif;
+    font-size: 10px;
+}
+
+.gallery-img {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.gallery-img img {
+    width: 25%;
+    height: auto;
+}
+
+.review-section {
+    padding: 40px;
+}
+
+.review-text {
+    text-align: center;
+    padding: 20px;
+    padding-top: 60px;
+}
+
+.review-text h1 {
+    font-family: 'Bebas Neue', cursive;
+    font-size: 60px;
+    font-weight: normal;
+    margin: 0;
+}
+
+.review {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.review-card {
+    background-color: black;
+    color: white;
+    width: 350px;
+    height: 350px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 20px;
+    gap: 40px;
+}
+
+.review-card h2 {
+    font-family: 'Bebas Neue', cursive;
+    font-size: 30px;
+    font-weight: normal;
+    margin: 0;
+}
+
+.review-card p {
+    font-family: 'Lora', serif;
+    font-size: 10px;
+}
+
+@media (max-width:1024px) {
+    .header {
+        position: static;
+        background-color: black;
+    }
+
+    .restaurant-text {
+        background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url(../images/restaurant-bg.png);
+        background-size: cover;
+        background-position: center;
+        min-height: 500px;
+    }
+
+    .restaurant-text h1 {
+        width: 491px;
+    }
+
+    .restaurant-img {
+        display: none;
+    }
+
+    .elegance-imgs {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .elegance-img1,
+    .elegance-img2,
+    .elegance-img3 {
+        width: 100%;
+        height: 500px;
+        background-position: center;
+        flex: none;
+    }
+
+    .gallery-img img {
+        width: 50%;
+    }
+
+    .review {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+@media (max-width:640px) {
+    .gallery-img img {
+        width: 100%;
+    }
+}
